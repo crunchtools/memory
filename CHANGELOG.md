@@ -33,6 +33,10 @@ All notable changes to this project are documented here. The format follows
   it, as 1.2.1 and 1.2.2 did, so the check passes; a tag cut on a feature
   merge is refused instead of shipping the way v1.2.0 did, labelled 1.1.2.
 
+### Fixed
+
+- `.sdlc/bin/sdlc` is sdlc's current bootstrap again: cosign comes from Red Hat's hardened image on registry.access.redhat.com, never ghcr.io (a2130).
+
 ## [1.2.2] - 2026-11-18
 
 ### Fixed
