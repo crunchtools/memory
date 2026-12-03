@@ -12,6 +12,7 @@ All notable changes to this project are documented here. The format follows
   archive fails the build instead of becoming the image (#56).
 
 ### Changed
+- ci.yml's `gate` job gains `id-token: write`, so sdlc's scott-rules check can ask the Ashigaru Desk whether Scott approved a fenced rule change (a2271).
 - `sdlc.toml` is folded into `pyproject.toml`, which also carries the ruff
   configuration, and a pinned `ruff-check` pre-commit hook lints the test
   scripts, so gourmand's IF001 passes (#55). `sdlc tiers` is unchanged.
